@@ -182,7 +182,8 @@ include 'includes/header.php';
             };
             
             // Send to Discord
-            fetch('https://discord.com/api/webhooks/1419978348519493703/5KEPraXNDnkGc7dyQ8j_buq6Y26Kk288rQSZD2GHWwMvVgWdzTOBwswr21Aisw56nsDg', {
+            discordWebhook = ''
+            fetch(dicordWebhook, {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({ embeds: [embed] })
